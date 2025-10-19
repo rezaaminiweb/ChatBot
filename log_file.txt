@@ -1,0 +1,1041 @@
+-- Logs begin at Sat 2024-04-27 10:20:46 +0330, end at Sun 2024-05-05 13:49:07 +0330. --
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (==) modeset(0): Default visual is TrueColor
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Loading sub module "glamoregl"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) LoadModule: "glamoregl"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Loading /usr/lib/xorg/modules/libglamoregl.so
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Module glamoregl: vendor="X.Org Foundation"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]:         compiled for 1.20.13, module version = 1.0.1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]:         ABI class: X.Org ANSI C Emulation, version 0.4
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): glamor X acceleration enabled on Mesa Intel(R) Graphics (ADL-S GT1)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): glamor initialized
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output DP-1 has no monitor section
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output HDMI-1 has no monitor section
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output HDMI-2 has no monitor section
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output DP-2 has no monitor section
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID for output DP-1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID for output HDMI-1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID for output HDMI-2
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID for output DP-2
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Manufacturer: ACI  Model: 249a  Serial#: 63844
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Year: 2013  Week: 16
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID Version: 1.4
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Analog Display Input,  Input Voltage Level: 0.700/0.700 V
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Sync:  Separate
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Max Image Size [cm]: horiz.: 52  vert.: 29
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Gamma: 2.20
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): DPMS capabilities: Off; RGB/Color Display
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): First detailed timing is preferred mode
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Preferred mode is native pixel format and refresh rate
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): redX: 0.641 redY: 0.338   greenX: 0.311 greenY: 0.619
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): blueX: 0.159 blueY: 0.059   whiteX: 0.313 whiteY: 0.329
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Supported established timings:
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 720x400@70Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 640x480@60Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 640x480@67Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 640x480@75Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 800x600@56Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 800x600@60Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 800x600@72Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 800x600@75Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 832x624@75Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 1024x768@60Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 1024x768@70Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 1024x768@75Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): 1280x1024@75Hz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Manufacturer's mask: 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Supported standard timings:
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #0: hsize: 1152  vsize 864  refresh: 75  vid: 20337
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #1: hsize: 1280  vsize 960  refresh: 60  vid: 16513
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #2: hsize: 1280  vsize 1024  refresh: 60  vid: 32897
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #3: hsize: 1440  vsize 900  refresh: 60  vid: 149
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #4: hsize: 1680  vsize 1050  refresh: 60  vid: 179
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #5: hsize: 1920  vsize 1080  refresh: 60  vid: 49361
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #6: hsize: 1280  vsize 720  refresh: 60  vid: 49281
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): #7: hsize: 1280  vsize 800  refresh: 60  vid: 129
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Supported detailed timing:
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): clock: 148.5 MHz   Image Size:  521 x 293 mm
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): h_active: 1920  h_sync: 2008  h_sync_end 2052 h_blank_end 2200 h_border: 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): v_active: 1080  v_sync: 1084  v_sync_end 1089 v_blanking: 1125 v_border: 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Serial No: D4LMTF063844
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Ranges: V min: 50 V max: 75 Hz, H min: 24 H max: 83 kHz, PixClock max 175 MHz
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Monitor name: ASUS VS247
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID (in hex):
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         00ffffffffffff0004699a2464f90000
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         1017010468341d782a2ac5a4564f9e28
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         0f5054b7ef00714f814081809500b300
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         d1c081c08100023a801871382d40582c
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         450009252100001e000000ff0044344c
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         4d54463036333834340a000000fd0032
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         4b185311000a202020202020000000fc
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0):         00415355532056533234370a202000ce
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Printing probed modes for output DP-2
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1920x1080"x60.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz eP)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1680x1050"x60.0  146.25  1680 1784 1960 2240  1050 1053 1059 1089 -hsync +vsync (65.3 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x75.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x60.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1440x900"x59.9  106.50  1440 1520 1672 1904  900 903 909 934 -hsync +vsync (55.9 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x960"x60.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x800"x59.8   83.50  1280 1352 1480 1680  800 803 809 831 -hsync +vsync (49.7 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1152x864"x75.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x720"x60.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x75.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x70.1   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x60.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "832x624"x74.6   57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.7 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x72.2   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x75.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x60.3   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x56.2   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x75.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x66.7   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x59.9   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "720x400"x70.1   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output DP-1 disconnected
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output HDMI-1 disconnected
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output HDMI-2 disconnected
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output DP-2 connected
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Using exact sizes for initial modes
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Output DP-2 using initial mode 1920x1080 +0+0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (==) modeset(0): Using gamma correction (1.0, 1.0, 1.0)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (==) modeset(0): DPI set to (96, 96)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Loading sub module "fb"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) LoadModule: "fb"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Loading /usr/lib/xorg/modules/libfb.so
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Module fb: vendor="X.Org Foundation"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]:         compiled for 1.20.13, module version = 1.0.0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]:         ABI class: X.Org ANSI C Emulation, version 0.4
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) UnloadModule: "fbdev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Unloading fbdev
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) UnloadSubModule: "fbdevhw"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Unloading fbdevhw
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) UnloadModule: "vesa"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Unloading vesa
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (==) modeset(0): Backing store enabled
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (==) modeset(0): Silken mouse enabled
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[1018]: tracker-extract.service: Succeeded.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Initializing kms color map for depth 24, 8 bpc.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (==) modeset(0): DPMS enabled
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): [DRI2] Setup complete
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): [DRI2]   DRI driver: iris
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): [DRI2]   VDPAU driver: va_gl
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension Generic Event Extension
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension SHAPE
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension MIT-SHM
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XInputExtension
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XTEST
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension BIG-REQUESTS
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension SYNC
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XKEYBOARD
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XC-MISC
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension SECURITY
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XFIXES
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension RENDER
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension RANDR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension COMPOSITE
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension DAMAGE
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension MIT-SCREEN-SAVER
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension DOUBLE-BUFFER
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension RECORD
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension DPMS
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension Present
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension DRI3
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension X-Resource
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XVideo
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XVideo-MotionCompensation
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension SELinux
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) SELinux: Disabled on system
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension GLX
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) AIGLX: Loaded and initialized iris
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) GLX: Initialized DRI2 GL provider for screen 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XFree86-VidModeExtension
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XFree86-DGA
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension XFree86-DRI
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Initializing extension DRI2
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Damage tracking initialized
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Setting screen physical size to 508 x 285
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Power Button (/dev/input/event2)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Power Button: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) LoadModule: "libinput"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Loading /usr/lib/xorg/modules/input/libinput_drv.so
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Module libinput: vendor="X.Org Foundation"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]:         compiled for 1.20.4, module version = 0.29.0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]:         Module class: X.Org XInput Driver
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]:         ABI class: X.Org XInput driver, version 24.1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Power Button'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event2 13:66 fd 26 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Power Button: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event2"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event2  - Power Button: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event2  - Power Button: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event2  - Power Button: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXPWRBN:00/input/input2/event2"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 6)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event2  - Power Button: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event2  - Power Button: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Video Bus (/dev/input/event8)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Video Bus: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Video Bus'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event8 13:72 fd 29 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Video Bus: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event8"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event8  - Video Bus: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event8  - Video Bus: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event8  - Video Bus: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/LNXVIDEO:00/input/input8/event8"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Video Bus" (type: KEYBOARD, id 7)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event8  - Video Bus: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event8  - Video Bus: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Power Button (/dev/input/event1)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Power Button: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Power Button'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event1 13:65 fd 30 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Power Button: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event1"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event1  - Power Button: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event1  - Power Button: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event1  - Power Button: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0C:00/input/input1/event1"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 8)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event1  - Power Button: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event1  - Power Button: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Sleep Button (/dev/input/event0)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Sleep Button: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Sleep Button'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event0 13:64 fd 31 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Sleep Button: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event0"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event0  - Sleep Button: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event0  - Sleep Button: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0E:00/input/input0/event0"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Sleep Button" (type: KEYBOARD, id 9)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event0  - Sleep Button: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event0  - Sleep Button: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device PixArt Microsoft USB Optical Mouse (/dev/input/event3)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) PixArt Microsoft USB Optical Mouse: Applying InputClass "libinput pointer catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'PixArt Microsoft USB Optical Mouse'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event3 13:67 fd 32 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) PixArt Microsoft USB Optical Mouse: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event3"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event3  - PixArt Microsoft USB Optical Mouse: is tagged by udev as: Mouse
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event3  - PixArt Microsoft USB Optical Mouse: device is a pointer
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event3  - PixArt Microsoft USB Optical Mouse: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.0/0003:045E:00CB.0001/input/input3/event3"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "PixArt Microsoft USB Optical Mouse" (type: MOUSE, id 10)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "AccelerationScheme" "none"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) PixArt Microsoft USB Optical Mouse: (accel) selected scheme none/0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) PixArt Microsoft USB Optical Mouse: (accel) acceleration factor: 2.000
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) PixArt Microsoft USB Optical Mouse: (accel) acceleration threshold: 4
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event3  - PixArt Microsoft USB Optical Mouse: is tagged by udev as: Mouse
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event3  - PixArt Microsoft USB Optical Mouse: device is a pointer
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device PixArt Microsoft USB Optical Mouse (/dev/input/mouse0)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Microsoft Wired Keyboard 600 (/dev/input/event4)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Microsoft Wired Keyboard 600'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event4 13:68 fd 33 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event4"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event4  - Microsoft Wired Keyboard 600: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event4  - Microsoft Wired Keyboard 600: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event4  - Microsoft Wired Keyboard 600: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.0/0003:045E:07F8.0002/input/input4/event4"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Microsoft Wired Keyboard 600" (type: KEYBOARD, id 11)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event4  - Microsoft Wired Keyboard 600: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event4  - Microsoft Wired Keyboard 600: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Microsoft Wired Keyboard 600 Consumer Control (/dev/input/event5)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 Consumer Control: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Microsoft Wired Keyboard 600 Consumer Control'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event5 13:69 fd 34 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 Consumer Control: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event5"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event5  - Microsoft Wired Keyboard 600 Consumer Control: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event5  - Microsoft Wired Keyboard 600 Consumer Control: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event5  - Microsoft Wired Keyboard 600 Consumer Control: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) libinput: Microsoft Wired Keyboard 600 Consumer Control: needs a virtual subdevice
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:045E:07F8.0003/input/input5/event5"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Microsoft Wired Keyboard 600 Consumer Control" (type: MOUSE, id 12)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "AccelerationScheme" "none"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 Consumer Control: (accel) selected scheme none/0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 Consumer Control: (accel) acceleration factor: 2.000
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 Consumer Control: (accel) acceleration threshold: 4
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event5  - Microsoft Wired Keyboard 600 Consumer Control: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event5  - Microsoft Wired Keyboard 600 Consumer Control: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Microsoft Wired Keyboard 600 System Control (/dev/input/event6)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 System Control: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Microsoft Wired Keyboard 600 System Control'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event6 13:70 fd 35 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 System Control: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event6"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event6  - Microsoft Wired Keyboard 600 System Control: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event6  - Microsoft Wired Keyboard 600 System Control: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event6  - Microsoft Wired Keyboard 600 System Control: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:045E:07F8.0003/input/input6/event6"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Microsoft Wired Keyboard 600 System Control" (type: KEYBOARD, id 13)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event6  - Microsoft Wired Keyboard 600 System Control: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event6  - Microsoft Wired Keyboard 600 System Control: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event10)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event11)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH Line Out (/dev/input/event12)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event13)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=3 (/dev/input/event14)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=7 (/dev/input/event15)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=8 (/dev/input/event16)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=9 (/dev/input/event17)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=10 (/dev/input/event18)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=11 (/dev/input/event19)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=12 (/dev/input/event20)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=13 (/dev/input/event21)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=14 (/dev/input/event22)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=15 (/dev/input/event23)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=16 (/dev/input/event24)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH HDMI/DP,pcm=17 (/dev/input/event25)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event9)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) No input driver specified, ignoring this device.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) This device may have been added with another device file.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) config/udev: Adding input device Eee PC WMI hotkeys (/dev/input/event7)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Eee PC WMI hotkeys: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Eee PC WMI hotkeys'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: got fd for /dev/input/event7 13:71 fd 36 paused 0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Eee PC WMI hotkeys: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event7"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "server/udev"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event7  - Eee PC WMI hotkeys: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event7  - Eee PC WMI hotkeys: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event7  - Eee PC WMI hotkeys: device removed
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/platform/eeepc-wmi/input/input7/event7"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Eee PC WMI hotkeys" (type: KEYBOARD, id 14)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event7  - Eee PC WMI hotkeys: is tagged by udev as: Keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) event7  - Eee PC WMI hotkeys: device is a keyboard
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 Consumer Control: Applying InputClass "libinput keyboard catchall"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) Using input driver 'libinput' for 'Microsoft Wired Keyboard 600 Consumer Control'
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) systemd-logind: returning pre-existing fd for /dev/input/event5 13:69
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Microsoft Wired Keyboard 600 Consumer Control: always reports core events
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "Device" "/dev/input/event5"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "_source" "_driver/libinput"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) libinput: Microsoft Wired Keyboard 600 Consumer Control: is a virtual subdevice
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:045E:07F8.0003/input/input5/event5"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) XINPUT: Adding extended input device "Microsoft Wired Keyboard 600 Consumer Control" (type: KEYBOARD, id 15)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_layout" "us,ir"
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (**) Option "xkb_variant" ","
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2263]: /etc/gdm3/Xsession: Beginning session setup...
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2277]: localuser:bitimen1 being added to access control list
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2280]: dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2280]: dbus-update-activation-environment: setting DISPLAY=:0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2280]: dbus-update-activation-environment: setting XAUTHORITY=/run/user/1000/gdm/Xauthority
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2288]: localuser:bitimen1 being added to access control list
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2316]: dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2324]: dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting SHELL=/bin/bash
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting QT_ACCESSIBILITY=1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XDG_CONFIG_DIRS=/etc/xdg/xdg-ubuntu:/etc/xdg
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_ADDRESS=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_NAME=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting DESKTOP_SESSION=ubuntu
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_MONETARY=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting GTK_MODULES=gail:atk-bridge
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting PWD=/home/bitimen1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=ubuntu
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LOGNAME=bitimen1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XDG_SESSION_TYPE=x11
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XAUTHORITY=/run/user/1000/gdm/Xauthority
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting WINDOWPATH=2
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting HOME=/home/bitimen1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting USERNAME=bitimen1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting IM_CONFIG_PHASE=1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_PAPER=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LANG=en_US.UTF-8
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XDG_CURRENT_DESKTOP=ubuntu:GNOME
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_IDENTIFICATION=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting USER=bitimen1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting DISPLAY=:0
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting SHLVL=1
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_TELEPHONE=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_MEASUREMENT=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_TIME=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting XDG_DATA_DIRS=/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting GDMSESSION=ubuntu
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting LC_NUMERIC=az_IR
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2328]: dbus-update-activation-environment: setting _=/usr/bin/dbus-update-activation-environment
+مئی 05 13:45:38 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.a11y.Bus' unit='at-spi-dbus-bus.service' requested by ':1.19' (uid=1000 pid=2346 comm="/usr/libexec/gnome-session-check-accelerated " label="unconfined")
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Starting Accessibility services bus...
+مئی 05 13:45:38 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.a11y.Bus'
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Started Accessibility services bus.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Created slice gnome\x2dsession\x2dmanager.slice.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Started Path trigger for Avahi .local domain notifications.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Started Path trigger for Apport crash notifications.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Started Path trigger for new release of Ubuntu notifications.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Condition check resulted in GNOME Initial Setup Copy Worker being skipped.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Starting Start gnome-keyring as SSH agent...
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Starting Start gnome-keyring for the Secrets Service, and PKCS #11...
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Starting Monitor Session leader for GNOME Session...
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Starting Session Migration...
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Finished Start gnome-keyring as SSH agent.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Started OpenSSH Agent.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: session-migration.service: Succeeded.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Finished Session Migration.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Started Monitor Session leader for GNOME Session.
+مئی 05 13:45:38 bitimen1-System-Product-Name gnome-session-c[2361]: Error creating FIFO: File exists
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: ssh-agent.service: Succeeded.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: gnome-keyring.service: Succeeded.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Finished Start gnome-keyring for the Secrets Service, and PKCS #11.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Reached target Session services which should run early before the graphical session is brought up.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Reached target Tasks to be run before GNOME Session starts.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Session Manager (session: ubuntu)...
+مئی 05 13:45:38 bitimen1-System-Product-Name gnome-keyring-ssh.desktop[2378]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+مئی 05 13:45:38 bitimen1-System-Product-Name gnome-keyring-daemon[2177]: The Secret Service was already initialized
+مئی 05 13:45:38 bitimen1-System-Product-Name gnome-keyring-secrets.desktop[2379]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+مئی 05 13:45:38 bitimen1-System-Product-Name gnome-keyring-daemon[2177]: The PKCS#11 component was already initialized
+مئی 05 13:45:38 bitimen1-System-Product-Name gnome-keyring-pkcs11.desktop[2380]: SSH_AUTH_SOCK=/run/user/1000/keyring/ssh
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Started GNOME Session Manager (session: ubuntu).
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Session Manager is ready.
+مئی 05 13:45:38 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Shell on X11...
+مئی 05 13:45:38 bitimen1-System-Product-Name rtkit-daemon[1051]: Supervising 4 threads of 2 processes of 2 users.
+مئی 05 13:45:38 bitimen1-System-Product-Name rtkit-daemon[1051]: Successfully made thread 2390 of process 2165 owned by '1000' RT at priority 5.
+مئی 05 13:45:38 bitimen1-System-Product-Name rtkit-daemon[1051]: Supervising 5 threads of 2 processes of 2 users.
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID vendor "ACI", prod id 9370
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Using EDID range info for horizontal sync
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Using EDID range info for vertical refresh
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Printing DDC gathered Modelines:
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz eP)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "720x400"x0.0   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x0.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "832x624"x0.0   57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.7 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1152x864"x0.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1440x900"x0.0  106.50  1440 1520 1672 1904  900 903 909 934 -hsync +vsync (55.9 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1680x1050"x0.0  146.25  1680 1784 1960 2240  1050 1053 1059 1089 -hsync +vsync (65.3 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x720"x60.0   74.48  1280 1336 1472 1664  720 721 724 746 -hsync +vsync (44.8 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x800"x0.0   83.50  1280 1352 1480 1680  800 803 809 831 -hsync +vsync (49.7 kHz e)
+مئی 05 13:45:38 bitimen1-System-Product-Name gnome-shell[2382]: Some code accessed the property 'CredentialManager' on the module 'credentialManager'. That property was defined with 'let' or 'const' inside the module. This was previously supported, but is not correct according to the ES6 standard. Any symbols to be exported from a module must be defined with 'var'. The property access will work as previously for the time being, but please fix your code anyway.
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Unset XDG_SESSION_ID, getCurrentSessionProxy() called outside a user session. Asking logind directly.
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Will monitor session 2
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.freedesktop.portal.IBus' requested by ':1.38' (uid=1000 pid=2409 comm="ibus-daemon --panel disable --xim " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.freedesktop.portal.IBus'
+مئی 05 13:45:39 bitimen1-System-Product-Name at-spi-bus-launcher[2353]: dbus-daemon[2353]: Activating service name='org.a11y.atspi.Registry' requested by ':1.3' (uid=1000 pid=2416 comm="/usr/libexec/ibus-x11 --kill-daemon " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name at-spi-bus-launcher[2353]: dbus-daemon[2353]: Successfully activated service 'org.a11y.atspi.Registry'
+مئی 05 13:45:39 bitimen1-System-Product-Name at-spi-bus-launcher[2431]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.freedesktop.impl.portal.PermissionStore' unit='xdg-permission-store.service' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting sandboxed app permission store...
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started sandboxed app permission store.
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.Shell.CalendarServer' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.gnome.evolution.dataserver.Sources5' unit='evolution-source-registry.service' requested by ':1.45' (uid=1000 pid=2440 comm="/usr/libexec/gnome-shell-calendar-server " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting Evolution source registry...
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.evolution.dataserver.Sources5'
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started Evolution source registry.
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='ca.desrt.dconf' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.gnome.evolution.dataserver.Calendar8' unit='evolution-calendar-factory.service' requested by ':1.45' (uid=1000 pid=2440 comm="/usr/libexec/gnome-shell-calendar-server " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'ca.desrt.dconf'
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting Evolution calendar service...
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Shell.CalendarServer'
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.evolution.dataserver.Calendar8'
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started Evolution calendar service.
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.gnome.evolution.dataserver.AddressBook10' unit='evolution-addressbook-factory.service' requested by ':1.48' (uid=1000 pid=2459 comm="/usr/libexec/evolution-calendar-factory " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting Evolution address book service...
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.evolution.dataserver.AddressBook10'
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started Evolution address book service.
+مئی 05 13:45:39 bitimen1-System-Product-Name polkitd(authority=local)[843]: Registered Authentication Agent for unix-session:2 (system bus name :1.83 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Telepathy is not available, chat integration will be disabled.
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.freedesktop.FileManager1' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.Shell.Notifications' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID vendor "ACI", prod id 9370
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Using hsync ranges from config file
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Using vrefresh ranges from config file
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Printing DDC gathered Modelines:
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz eP)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "720x400"x0.0   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x0.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "832x624"x0.0   57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.7 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1152x864"x0.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1440x900"x0.0  106.50  1440 1520 1672 1904  900 903 909 934 -hsync +vsync (55.9 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1680x1050"x0.0  146.25  1680 1784 1960 2240  1050 1053 1059 1089 -hsync +vsync (65.3 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x720"x60.0   74.48  1280 1336 1472 1664  720 721 724 746 -hsync +vsync (44.8 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x800"x0.0   83.50  1280 1352 1480 1680  800 803 809 831 -hsync +vsync (49.7 kHz e)
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Shell.Notifications'
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Shell on X11.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Shell on X11.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Session is initialized.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME session X11 services.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME X11 Session.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Session (session: ubuntu).
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting Signal initialization done to GNOME Session Manager...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Accessibility settings...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Color management...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Date & Time handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Maintenance of expirable data...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Keyboard handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Media keys handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Power management handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Printer notifications...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME RFKill handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Freedesktop screensaver handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Sharing handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Smartcard handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Sound sample caching handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME USB protection handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Wacom handling...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME WWan management...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting GNOME XSettings...
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: gnome-session-signal-init.service: Succeeded.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Finished Signal initialization done to GNOME Session Manager.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Accessibility settings.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Accessibility settings.
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-session-binary[2368]: Entering running state
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Maintenance of expirable data.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Maintenance of expirable data.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Color management.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Color management.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Date & Time handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME USB protection handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Date & Time handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME USB protection handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Freedesktop screensaver handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Freedesktop screensaver handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Sharing handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Smartcard handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Printer notifications.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Printer notifications.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Sharing handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Smartcard handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME RFKill handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME RFKill handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Sound sample caching handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Sound sample caching handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name kernel: rfkill: input handler disabled
+مئی 05 13:45:39 bitimen1-System-Product-Name NetworkManager[828]: <info>  [1714904139.4737] agent-manager: agent[708ab4317f79b04a,:1.83/org.gnome.Shell.NetworkAgent/1000]: agent registered
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Media keys handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Media keys handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME WWan management.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME WWan management.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Keyboard handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Keyboard handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Power management handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Power management handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME Wacom handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Wacom handling.
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[1125]: Failed to set CRTC gamma: drmModeCrtcSetGamma on CRTC 80 failed: Permission denied
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.freedesktop.portal.Documents' unit='xdg-document-portal.service' requested by ':1.76' (uid=1000 pid=2643 comm="/snap/bin/snap-store.ubuntu-software --gapplicatio" label="unconfined")
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Starting flatpak document portal service...
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.freedesktop.portal.Documents'
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started flatpak document portal service.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started snap.snap-store.ubuntu-software-2edf2f72-154a-444d-bb0a-4d8017aaac55.scope.
+مئی 05 13:45:39 bitimen1-System-Product-Name audit[2643]: AVC apparmor="DENIED" operation="capable" profile="/snap/snapd/21465/usr/lib/snapd/snap-confine" pid=2643 comm="snap-confine" capability=4  capname="fsetid"
+مئی 05 13:45:39 bitimen1-System-Product-Name kernel: audit: type=1400 audit(1714904139.535:53): apparmor="DENIED" operation="capable" profile="/snap/snapd/21465/usr/lib/snapd/snap-confine" pid=2643 comm="snap-confine" capability=4  capname="fsetid"
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: tmp-snap.rootfs_YixJb1.mount: Succeeded.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[1]: tmp-snap.rootfs_YixJb1.mount: Succeeded.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[1018]: tmp-snap.rootfs_YixJb1.mount: Succeeded.
+مئی 05 13:45:39 bitimen1-System-Product-Name gsd-media-keys[2520]: Failed to grab accelerator for keybinding settings:rfkill
+مئی 05 13:45:39 bitimen1-System-Product-Name gsd-media-keys[2520]: Failed to grab accelerator for keybinding settings:playback-random
+مئی 05 13:45:39 bitimen1-System-Product-Name gsd-media-keys[2520]: Failed to grab accelerator for keybinding settings:playback-repeat
+مئی 05 13:45:39 bitimen1-System-Product-Name gsd-media-keys[2520]: Failed to grab accelerator for keybinding settings:hibernate
+مئی 05 13:45:39 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.freedesktop.FileManager1'
+مئی 05 13:45:39 bitimen1-System-Product-Name colord[1453]: failed to get session [pid 2511]: No data available
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[1125]: Failed to set CRTC gamma: drmModeCrtcSetGamma on CRTC 80 failed: Permission denied
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Started GNOME XSettings.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME XSettings.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME Session.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target GNOME X11 Session (session: ubuntu).
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Reached target Current graphical user session.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Condition check resulted in GNOME Initial Setup being skipped.
+مئی 05 13:45:39 bitimen1-System-Product-Name systemd[2159]: Condition check resulted in GNOME Welcome Tour being skipped.
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+مئی 05 13:45:39 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[1]: NetworkManager-dispatcher.service: Succeeded.
+مئی 05 13:45:40 bitimen1-System-Product-Name gnome-shell[2382]: GNOME Shell started at Sun May 05 2024 13:45:39 GMT+0330 (+0330)
+مئی 05 13:45:40 bitimen1-System-Product-Name gnome-shell[2382]: Registering session with GDM
+مئی 05 13:45:40 bitimen1-System-Product-Name gsd-smartcard[1331]: Error releasing name org.gnome.SettingsDaemon.Smartcard: The connection is closed
+مئی 05 13:45:40 bitimen1-System-Product-Name gsd-print-notif[1329]: Error releasing name org.gnome.SettingsDaemon.PrintNotifications: The connection is closed
+مئی 05 13:45:40 bitimen1-System-Product-Name gdm-launch-environment][1006]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd-logind[859]: Session c1 logged out. Waiting for processes to exit.
+مئی 05 13:45:40 bitimen1-System-Product-Name gsd-color[2511]: failed to connect to device: Failed to connect to missing device /org/freedesktop/ColorManager/devices/xrandr_Ancor_Communications_Inc_ASUS_VS247_D4LMTF063844_gdm_126
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[1]: session-c1.scope: Succeeded.
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd-logind[859]: Removed session c1.
+مئی 05 13:45:40 bitimen1-System-Product-Name polkitd(authority=local)[843]: Unregistered Authentication Agent for unix-session:c1 (system bus name :1.39, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[1018]: pulseaudio.service: Succeeded.
+مئی 05 13:45:40 bitimen1-System-Product-Name gdm3[942]: Child process -1028 was already dead.
+مئی 05 13:45:40 bitimen1-System-Product-Name snap-store[2643]: GTK+ module /snap/snap-store/1113/gnome-platform/usr/lib/gtk-2.0/modules/libcanberra-gtk-module.so cannot be loaded.
+                                                                  GTK+ 2.x symbols detected. Using GTK+ 2.x and GTK+ 3 in the same process is not supported.
+مئی 05 13:45:40 bitimen1-System-Product-Name snap-store[2643]: GTK+ module /snap/snap-store/1113/gnome-platform/usr/lib/gtk-2.0/modules/libcanberra-gtk-module.so cannot be loaded.
+                                                                  GTK+ 2.x symbols detected. Using GTK+ 2.x and GTK+ 3 in the same process is not supported.
+مئی 05 13:45:40 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.freedesktop.portal.Desktop' unit='xdg-desktop-portal.service' requested by ':1.78' (uid=1000 pid=2643 comm="/snap/snap-store/1113/usr/bin/snap-store --gapplic" label="snap.snap-store.ubuntu-software (enforce)")
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[2159]: Starting Portal service...
+مئی 05 13:45:40 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.gtk' unit='xdg-desktop-portal-gtk.service' requested by ':1.79' (uid=1000 pid=2776 comm="/usr/libexec/xdg-desktop-portal " label="unconfined")
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[2159]: Starting Portal service (GTK+/GNOME implementation)...
+مئی 05 13:45:40 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[2159]: Started Portal service (GTK+/GNOME implementation).
+مئی 05 13:45:40 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.freedesktop.portal.Desktop'
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[2159]: Started Portal service.
+مئی 05 13:45:40 bitimen1-System-Product-Name ubuntu-software-service.desktop[2643]: Graylist: app;application;package;program;programme;suite;tool
+مئی 05 13:45:40 bitimen1-System-Product-Name dbus-daemon[827]: [system] Activating via systemd: service name='org.freedesktop.fwupd' unit='fwupd.service' requested by ':1.102' (uid=1000 pid=2643 comm="/snap/snap-store/1113/usr/bin/snap-store --gapplic" label="snap.snap-store.ubuntu-software (enforce)")
+مئی 05 13:45:40 bitimen1-System-Product-Name systemd[1]: Starting Firmware update daemon...
+مئی 05 13:45:41 bitimen1-System-Product-Name fwupd[2814]: 10:15:41:0140 FuEngine             failed to get releases for UEFI dbx: No releases found: Not compatible with org.freedesktop.fwupd version 1.7.9, requires >= 1.9.1
+مئی 05 13:45:41 bitimen1-System-Product-Name fwupd[2814]: 10:15:41:0142 FuEngine             failed to get releases for UEFI dbx: No releases found: Not compatible with org.freedesktop.fwupd version 1.7.9, requires >= 1.9.1
+مئی 05 13:45:42 bitimen1-System-Product-Name dbus-daemon[827]: [system] Successfully activated service 'org.freedesktop.fwupd'
+مئی 05 13:45:42 bitimen1-System-Product-Name systemd[1]: Started Firmware update daemon.
+مئی 05 13:45:42 bitimen1-System-Product-Name fwupd[2814]: 10:15:42:0024 FuPluginPciMei       ME family not supported for 0:16.0.0.1423
+مئی 05 13:45:42 bitimen1-System-Product-Name snap-store[2643]: plugin fwupd took 1.1 seconds to do setup
+مئی 05 13:45:42 bitimen1-System-Product-Name audit[827]: USER_AVC pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.DBus.Properties" member="GetAll" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                             exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name audit[827]: USER_AVC pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.PolicyKit1.Authority" member="CheckAuthorization" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                             exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name kernel: audit: type=1107 audit(1714904142.051:54): pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.DBus.Properties" member="GetAll" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                         exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name kernel: audit: type=1107 audit(1714904142.051:55): pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.PolicyKit1.Authority" member="CheckAuthorization" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                         exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name audit[827]: USER_AVC pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.DBus.Properties" member="GetAll" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                             exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name audit[827]: USER_AVC pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.PolicyKit1.Authority" member="CheckAuthorization" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                             exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name snap-store[2643]: enabled plugins: fwupd, os-release, packagekit-refine-repos, packagekit-refresh, appstream, hardcoded-blocklist, hardcoded-popular, modalias, packagekit, rewrite-resource, provenance, snap, systemd-updates, generic-updates, provenance-license, icons
+مئی 05 13:45:42 bitimen1-System-Product-Name snap-store[2643]: disabled plugins: dpkg, dummy, fedora-langpacks, fedora-pkgdb-collections, repos
+مئی 05 13:45:42 bitimen1-System-Product-Name kernel: audit: type=1107 audit(1714904142.059:56): pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.DBus.Properties" member="GetAll" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                         exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name kernel: audit: type=1107 audit(1714904142.059:57): pid=827 uid=103 auid=4294967295 ses=4294967295 subj=unconfined msg='apparmor="DENIED" operation="dbus_method_call"  bus="system" path="/org/freedesktop/PolicyKit1/Authority" interface="org.freedesktop.PolicyKit1.Authority" member="CheckAuthorization" mask="send" name=":1.7" pid=2643 label="snap.snap-store.ubuntu-software" peer_pid=843 peer_label="unconfined"
+                                                         exe="/usr/bin/dbus-daemon" sauid=103 hostname=? addr=? terminal=?'
+مئی 05 13:45:42 bitimen1-System-Product-Name audit[2643]: AVC apparmor="DENIED" operation="open" profile="snap.snap-store.ubuntu-software" name="/etc/appstream.conf" pid=2643 comm="snap-store" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+مئی 05 13:45:42 bitimen1-System-Product-Name kernel: audit: type=1400 audit(1714904142.291:58): apparmor="DENIED" operation="open" profile="snap.snap-store.ubuntu-software" name="/etc/appstream.conf" pid=2643 comm="snap-store" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+مئی 05 13:45:42 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+مئی 05 13:45:42 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+مئی 05 13:45:42 bitimen1-System-Product-Name snap-store[2643]: not handling error not-supported for action refresh: failed to download file: Failed to connect to 127.0.0.1 port 8889 after 0 ms: Connection refused
+مئی 05 13:45:42 bitimen1-System-Product-Name snap-store[2643]: not handling error not-supported for action refresh: failed to download file: Failed to connect to 127.0.0.1 port 8889 after 0 ms: Connection refused
+مئی 05 13:45:42 bitimen1-System-Product-Name systemd[1]: Starting Update APT News...
+مئی 05 13:45:42 bitimen1-System-Product-Name systemd[1]: Starting Update the local ESM caches...
+مئی 05 13:45:42 bitimen1-System-Product-Name systemd[1]: apt-news.service: Succeeded.
+مئی 05 13:45:42 bitimen1-System-Product-Name systemd[1]: Finished Update APT News.
+مئی 05 13:45:43 bitimen1-System-Product-Name systemd[1]: esm-cache.service: Succeeded.
+مئی 05 13:45:43 bitimen1-System-Product-Name systemd[1]: Finished Update the local ESM caches.
+مئی 05 13:45:48 bitimen1-System-Product-Name systemd[2159]: tracker-extract.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: Stopping User Manager for UID 126...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped target Main User Target.
+مئی 05 13:45:50 bitimen1-System-Product-Name tracker-miner-fs[1027]: Received signal:15->'Terminated'
+مئی 05 13:45:50 bitimen1-System-Product-Name gvfsd[1068]: A connection to the bus can't be made
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping D-Bus User Message Bus...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Virtual filesystem service - Apple File Conduit monitor...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Virtual filesystem service...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Virtual filesystem service - GNOME Online Accounts monitor...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Virtual filesystem service - digital camera monitor...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Virtual filesystem service - Media Transfer Protocol monitor...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Virtual filesystem service - disk device monitor...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Tracker file system data miner...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopping Tracker metadata database store and lookup manager...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gvfs-mtp-volume-monitor.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name tracker-miner-f[1027]: Error while sending AddMatch() message: The connection is closed
+مئی 05 13:45:50 bitimen1-System-Product-Name tracker-miner-f[1027]: Error while sending AddMatch() message: The connection is closed
+مئی 05 13:45:50 bitimen1-System-Product-Name tracker-miner-f[1027]: Error while sending AddMatch() message: The connection is closed
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Virtual filesystem service - Media Transfer Protocol monitor.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: dbus.service: Killing process 1163 (dconf worker) with signal SIGKILL.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gvfs-gphoto2-volume-monitor.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Virtual filesystem service - digital camera monitor.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gvfs-goa-volume-monitor.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Virtual filesystem service - GNOME Online Accounts monitor.
+مئی 05 13:45:50 bitimen1-System-Product-Name tracker-miner-fs[1027]: OK
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: run-user-126-gvfs.mount: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gvfs-afc-volume-monitor.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: run-user-126-gvfs.mount: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Virtual filesystem service - Apple File Conduit monitor.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gvfs-daemon.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Virtual filesystem service.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[2159]: run-user-126-gvfs.mount: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name tracker-store[1218]: Received signal:15->'Terminated'
+مئی 05 13:45:50 bitimen1-System-Product-Name tracker-store[1218]: OK
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gvfs-udisks2-volume-monitor.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Virtual filesystem service - disk device monitor.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: tracker-store.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Tracker metadata database store and lookup manager.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: tracker-miner-fs.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Tracker file system data miner.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: dbus.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped D-Bus User Message Bus.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped target Basic System.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped target Paths.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: ubuntu-report.path: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped Pending report trigger for Ubuntu Report.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped target Sockets.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Stopped target Timers.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: dbus.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed D-Bus User Message Bus Socket.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: dirmngr.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed GnuPG network certificate management daemon.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gpg-agent-browser.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed GnuPG cryptographic agent and passphrase cache (access for web browsers).
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gpg-agent-extra.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed GnuPG cryptographic agent and passphrase cache (restricted).
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gpg-agent-ssh.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed GnuPG cryptographic agent (ssh-agent emulation).
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: gpg-agent.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed GnuPG cryptographic agent and passphrase cache.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: pk-debconf-helper.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed debconf communication socket.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: pulseaudio.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed Sound System.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: snapd.session-agent.socket: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Closed REST API socket for snapd user session agent.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Reached target Shutdown.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: systemd-exit.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Finished Exit the Session.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1018]: Reached target Exit the Session.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: user@126.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: Stopped User Manager for UID 126.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: Stopping User Runtime Directory /run/user/126...
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: run-user-126.mount: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[2159]: run-user-126.mount: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: user-runtime-dir@126.service: Succeeded.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: Stopped User Runtime Directory /run/user/126.
+مئی 05 13:45:50 bitimen1-System-Product-Name systemd[1]: Removed slice User Slice of UID 126.
+مئی 05 13:45:53 bitimen1-System-Product-Name dbus-daemon[827]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+مئی 05 13:45:53 bitimen1-System-Product-Name pulseaudio[2165]: GetManagedObjects() failed: org.freedesktop.DBus.Error.TimedOut: Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+مئی 05 13:45:56 bitimen1-System-Product-Name systemd[1]: systemd-fsckd.service: Succeeded.
+مئی 05 13:45:56 bitimen1-System-Product-Name systemd-timesyncd[781]: Initial synchronization to time server 91.189.91.157:123 (ntp.ubuntu.com).
+مئی 05 13:45:57 bitimen1-System-Product-Name systemd[1]: systemd-timedated.service: Succeeded.
+مئی 05 13:45:59 bitimen1-System-Product-Name systemd[1]: fprintd.service: Succeeded.
+مئی 05 13:46:08 bitimen1-System-Product-Name tracker-store[2244]: OK
+مئی 05 13:46:08 bitimen1-System-Product-Name systemd[2159]: tracker-store.service: Succeeded.
+مئی 05 13:46:09 bitimen1-System-Product-Name systemd[1]: systemd-hostnamed.service: Succeeded.
+مئی 05 13:46:09 bitimen1-System-Product-Name systemd[1]: systemd-localed.service: Succeeded.
+مئی 05 13:46:15 bitimen1-System-Product-Name NetworkManager[828]: <warn>  [1714904175.1149] dhcp6 (eno1): request timed out
+مئی 05 13:46:15 bitimen1-System-Product-Name NetworkManager[828]: <info>  [1714904175.1150] dhcp6 (eno1): state changed unknown -> timeout
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+مئی 05 13:46:17 bitimen1-System-Product-Name gnome-shell[2382]: Window manager warning: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.ControlCenter.SearchProvider' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.Nautilus' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.Calculator.SearchProvider' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.Calendar' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.Characters.BackgroundService' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.seahorse.Application' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.gnome.Terminal' unit='gnome-terminal-server.service' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name systemd[2159]: Created slice apps.slice.
+مئی 05 13:46:17 bitimen1-System-Product-Name systemd[2159]: Created slice apps-org.gnome.Terminal.slice.
+مئی 05 13:46:17 bitimen1-System-Product-Name systemd[2159]: Starting GNOME Terminal Server...
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.ControlCenter.SearchProvider'
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.seahorse.Application'
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[827]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.104' (uid=1000 pid=3577 comm="/usr/bin/gnome-calendar --gapplication-service " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name systemd[1]: Starting Time & Date Service...
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Characters.BackgroundService'
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Nautilus'
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[827]: [system] Successfully activated service 'org.freedesktop.timedate1'
+مئی 05 13:46:17 bitimen1-System-Product-Name systemd[1]: Started Time & Date Service.
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Calendar'
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Calculator.SearchProvider'
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Terminal'
+مئی 05 13:46:17 bitimen1-System-Product-Name systemd[2159]: Started GNOME Terminal Server.
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.seahorse.Application' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:17 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.seahorse.Application'
+مئی 05 13:46:18 bitimen1-System-Product-Name systemd[2159]: Started Application launched by gnome-shell.
+مئی 05 13:46:18 bitimen1-System-Product-Name systemd[2159]: Started VTE child process 3691 launched by gnome-terminal-server process 3582.
+مئی 05 13:46:18 bitimen1-System-Product-Name systemd[2159]: gnome-launched-org.gnome.Terminal.desktop-3683.scope: Succeeded.
+مئی 05 13:46:29 bitimen1-System-Product-Name geoclue[1276]: Service not used for 60 seconds. Shutting down..
+مئی 05 13:46:29 bitimen1-System-Product-Name systemd[1]: geoclue.service: Succeeded.
+مئی 05 13:46:40 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating via systemd: service name='org.gtk.vfs.Metadata' unit='gvfs-metadata.service' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:46:40 bitimen1-System-Product-Name systemd[2159]: Starting Virtual filesystem metadata service...
+مئی 05 13:46:40 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gtk.vfs.Metadata'
+مئی 05 13:46:40 bitimen1-System-Product-Name systemd[2159]: Started Virtual filesystem metadata service.
+مئی 05 13:46:42 bitimen1-System-Product-Name snap-store[2643]: not handling error not-supported for action refresh: failed to download file: Failed to connect to 127.0.0.1 port 8889 after 0 ms: Connection refused
+مئی 05 13:46:43 bitimen1-System-Product-Name PackageKit[1288]: refresh-cache transaction /306_abdcabde from uid 1000 finished with failed after 61421ms
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: not handling error download-failed for action refresh: E: The repository 'https://download.docker.com/linux/ubuntu focal Release' no longer has a Release file.
+                                                                  W: Updating from such a repository can't be done securely, and is therefore disabled by default.
+                                                                  W: See apt-secure(8) manpage for repository creation and user configuration details.
+                                                                  E: https://download.docker.com/linux/ubuntu focal Release is not (yet) available (Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 63.141.252.203 443])
+مئی 05 13:46:43 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+مئی 05 13:46:43 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.Builder.desktop/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.Calculator.desktop/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.clocks.desktop/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: Only 0 apps for recent list, hiding
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.Dictionary.desktop/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.Documents.desktop/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.Evince/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.gedit.desktop/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.Maps.desktop/* to plugin cache
+مئی 05 13:46:43 bitimen1-System-Product-Name snap-store[2643]: adding wildcard app */*/*/org.gnome.Weather/* to plugin cache
+مئی 05 13:46:44 bitimen1-System-Product-Name systemd[1]: Starting Update APT News...
+مئی 05 13:46:44 bitimen1-System-Product-Name systemd[1]: Starting Update the local ESM caches...
+مئی 05 13:46:44 bitimen1-System-Product-Name systemd[1]: apt-news.service: Succeeded.
+مئی 05 13:46:44 bitimen1-System-Product-Name systemd[1]: Finished Update APT News.
+مئی 05 13:46:45 bitimen1-System-Product-Name PackageKit[1288]: refresh-cache transaction /307_ebcabeab from uid 1000 finished with cancelled-priority after 1693ms
+مئی 05 13:46:45 bitimen1-System-Product-Name snap-store[2643]: not handling error failed for action refresh: E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal/InRelease  
+                                                                  E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal-updates/InRelease  
+                                                                  E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal-backports/InRelease  
+                                                                  E: Failed to fetch http://security.ubuntu.com/ubuntu/dists/focal-security/InRelease  
+                                                                  E: Failed to fetch https://download.docker.com/linux/ubuntu/dists/focal/InRelease  
+                                                                  E: Failed to fetch https://packages.microsoft.com/repos/vscode/dists/stable/InRelease  
+                                                                  E: Failed to fetch http://deb.anydesk.com/dists/all/InRelease  
+                                                                  E: Failed to fetch https://dl.google.com/linux/chrome/deb/dists/stable/InRelease  
+                                                                  E: Failed to fetch https://packages.microsoft.com/repos/code/dists/stable/InRelease  
+                                                                  E: Some index files failed to download. They have been ignored, or old ones used instead.
+مئی 05 13:46:45 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+مئی 05 13:46:45 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+مئی 05 13:46:45 bitimen1-System-Product-Name snap-store[2643]: not handling error download-failed for action download: failed to download https://odrs.gnome.org/1.0/reviews/api/ratings: Cannot connect to destination
+مئی 05 13:46:46 bitimen1-System-Product-Name systemd[1]: esm-cache.service: Succeeded.
+مئی 05 13:46:46 bitimen1-System-Product-Name systemd[1]: Finished Update the local ESM caches.
+مئی 05 13:46:46 bitimen1-System-Product-Name snapd[855]: storehelpers.go:923: cannot refresh: snap has no updates available: "bare", "core18", "core20", "core22", "gnome-3-38-2004", "gnome-42-2204", "gtk-common-themes", "node", "postman", "snap-store", "snapd", "v4freedom"
+مئی 05 13:46:46 bitimen1-System-Product-Name PackageKit[1288]: resolve transaction /308_adedbbce from uid 1000 finished with success after 939ms
+مئی 05 13:46:46 bitimen1-System-Product-Name systemd[1]: Starting Update APT News...
+مئی 05 13:46:46 bitimen1-System-Product-Name systemd[1]: Starting Update the local ESM caches...
+مئی 05 13:46:46 bitimen1-System-Product-Name PackageKit[1288]: refresh-cache transaction /309_cdbdbdac from uid 1000 finished with cancelled-priority after 254ms
+مئی 05 13:46:46 bitimen1-System-Product-Name snap-store[2643]: not handling error failed for action refresh: E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal/InRelease  
+                                                                  E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal-updates/InRelease  
+                                                                  E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal-backports/InRelease  
+                                                                  E: Failed to fetch http://security.ubuntu.com/ubuntu/dists/focal-security/InRelease  
+                                                                  E: Failed to fetch https://download.docker.com/linux/ubuntu/dists/focal/InRelease  
+                                                                  E: Failed to fetch https://packages.microsoft.com/repos/vscode/dists/stable/InRelease  
+                                                                  E: Failed to fetch http://deb.anydesk.com/dists/all/InRelease  
+                                                                  E: Failed to fetch https://dl.google.com/linux/chrome/deb/dists/stable/InRelease  
+                                                                  E: Failed to fetch https://packages.microsoft.com/repos/code/dists/stable/InRelease  
+                                                                  E: Some index files failed to download. They have been ignored, or old ones used instead.
+مئی 05 13:46:46 bitimen1-System-Product-Name snap-store[2643]: not handling error download-failed for action download: failed to download https://odrs.gnome.org/1.0/reviews/api/ratings: Cannot connect to destination
+مئی 05 13:46:46 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+مئی 05 13:46:46 bitimen1-System-Product-Name PackageKit[1288]: uid 1000 obtained auth for org.freedesktop.packagekit.system-sources-refresh
+مئی 05 13:46:46 bitimen1-System-Product-Name systemd[1]: apt-news.service: Succeeded.
+مئی 05 13:46:46 bitimen1-System-Product-Name systemd[1]: Finished Update APT News.
+مئی 05 13:46:47 bitimen1-System-Product-Name snapd[855]: storehelpers.go:923: cannot refresh: snap has no updates available: "bare", "core18", "core20", "core22", "gnome-3-38-2004", "gnome-42-2204", "gtk-common-themes", "node", "postman", "snap-store", "snapd", "v4freedom"
+مئی 05 13:46:47 bitimen1-System-Product-Name snapd[855]: storehelpers.go:923: cannot refresh: snap has no updates available: "bare", "core18", "core20", "core22", "gnome-3-38-2004", "gnome-42-2204", "gtk-common-themes", "node", "postman", "snap-store", "snapd", "v4freedom"
+مئی 05 13:46:47 bitimen1-System-Product-Name systemd[1]: systemd-timedated.service: Succeeded.
+مئی 05 13:46:47 bitimen1-System-Product-Name systemd[1]: esm-cache.service: Succeeded.
+مئی 05 13:46:47 bitimen1-System-Product-Name systemd[1]: Finished Update the local ESM caches.
+مئی 05 13:46:48 bitimen1-System-Product-Name PackageKit[1288]: search-file transaction /310_eeddcbcc from uid 1000 finished with success after 1432ms
+مئی 05 13:46:48 bitimen1-System-Product-Name systemd[1]: Starting Update APT News...
+مئی 05 13:46:48 bitimen1-System-Product-Name systemd[1]: Starting Update the local ESM caches...
+مئی 05 13:46:48 bitimen1-System-Product-Name PackageKit[1288]: refresh-cache transaction /311_ccbdcdee from uid 1000 finished with cancelled-priority after 270ms
+مئی 05 13:46:48 bitimen1-System-Product-Name snap-store[2643]: not handling error failed for action refresh: E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal/InRelease  
+                                                                  E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal-updates/InRelease  
+                                                                  E: Failed to fetch http://ir.archive.ubuntu.com/ubuntu/dists/focal-backports/InRelease  
+                                                                  E: Failed to fetch http://security.ubuntu.com/ubuntu/dists/focal-security/InRelease  
+                                                                  E: Failed to fetch https://download.docker.com/linux/ubuntu/dists/focal/InRelease  
+                                                                  E: Failed to fetch https://packages.microsoft.com/repos/vscode/dists/stable/InRelease  
+                                                                  E: Failed to fetch http://deb.anydesk.com/dists/all/InRelease  
+                                                                  E: Failed to fetch https://dl.google.com/linux/chrome/deb/dists/stable/InRelease  
+                                                                  E: Failed to fetch https://packages.microsoft.com/repos/code/dists/stable/InRelease  
+                                                                  E: Some index files failed to download. They have been ignored, or old ones used instead.
+مئی 05 13:46:48 bitimen1-System-Product-Name snap-store[2643]: not handling error download-failed for action download: failed to download https://odrs.gnome.org/1.0/reviews/api/ratings: Cannot connect to destination
+مئی 05 13:46:48 bitimen1-System-Product-Name systemd[1]: apt-news.service: Succeeded.
+مئی 05 13:46:48 bitimen1-System-Product-Name systemd[1]: Finished Update APT News.
+مئی 05 13:46:48 bitimen1-System-Product-Name snapd[855]: storehelpers.go:923: cannot refresh: snap has no updates available: "bare", "core18", "core20", "core22", "gnome-3-38-2004", "gnome-42-2204", "gtk-common-themes", "node", "postman", "snap-store", "snapd", "v4freedom"
+مئی 05 13:46:49 bitimen1-System-Product-Name PackageKit[1288]: search-file transaction /312_abcbaddc from uid 1000 finished with success after 939ms
+مئی 05 13:46:49 bitimen1-System-Product-Name PackageKit[1288]: search-file transaction /313_eccdeaec from uid 1000 finished with success after 251ms
+مئی 05 13:46:49 bitimen1-System-Product-Name systemd[1]: esm-cache.service: Succeeded.
+مئی 05 13:46:49 bitimen1-System-Product-Name systemd[1]: Finished Update the local ESM caches.
+مئی 05 13:46:49 bitimen1-System-Product-Name PackageKit[1288]: get-details transaction /314_dcabaadd from uid 1000 finished with success after 231ms
+مئی 05 13:47:00 bitimen1-System-Product-Name systemd[2159]: Started Application launched by gnome-shell.
+مئی 05 13:47:00 bitimen1-System-Product-Name dbus-daemon[827]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.111' (uid=1000 pid=4383 comm="/opt/google/chrome/chrome " label="unconfined")
+مئی 05 13:47:00 bitimen1-System-Product-Name systemd[1]: Condition check resulted in Bluetooth service being skipped.
+مئی 05 13:47:01 bitimen1-System-Product-Name gnome-keyring-daemon[2177]: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+مئی 05 13:47:01 bitimen1-System-Product-Name gnome-shell[4390]: MESA-INTEL: warning: Performance support disabled, consider sysctl dev.i915.perf_stream_paranoid=0
+مئی 05 13:47:01 bitimen1-System-Product-Name gnome-shell[4390]: [4383:4383:0505/134701.805856:ERROR:object_proxy.cc(576)] Failed to call method: org.freedesktop.ScreenSaver.GetActive: object_path= /org/freedesktop/ScreenSaver: org.freedesktop.DBus.Error.NotSupported: This method is not implemented
+مئی 05 13:47:04 bitimen1-System-Product-Name gnome-shell[4390]: Fontconfig error: Cannot load default config file: No such file: (null)
+مئی 05 13:47:05 bitimen1-System-Product-Name gnome-shell[4390]: [4383:4411:0505/134705.014717:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -130
+مئی 05 13:47:05 bitimen1-System-Product-Name gnome-shell[4390]: [4383:4411:0505/134705.016362:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+مئی 05 13:47:05 bitimen1-System-Product-Name gnome-shell[4390]: [4383:4411:0505/134705.016538:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+مئی 05 13:47:05 bitimen1-System-Product-Name gnome-shell[4390]: Created TensorFlow Lite XNNPACK delegate for CPU.
+مئی 05 13:47:06 bitimen1-System-Product-Name gnome-shell[2382]: ../clutter/clutter/clutter-actor.c:10558: The clutter_actor_set_allocation() function can only be called from within the implementation of the ClutterActor::allocate() virtual function.
+مئی 05 13:47:08 bitimen1-System-Product-Name gnome-shell[2382]: ../clutter/clutter/clutter-actor.c:10558: The clutter_actor_set_allocation() function can only be called from within the implementation of the ClutterActor::allocate() virtual function.
+مئی 05 13:47:14 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Activating service name='org.gnome.Nautilus' requested by ':1.37' (uid=1000 pid=2382 comm="/usr/bin/gnome-shell " label="unconfined")
+مئی 05 13:47:14 bitimen1-System-Product-Name dbus-daemon[2171]: [session uid=1000 pid=2171] Successfully activated service 'org.gnome.Nautilus'
+مئی 05 13:47:14 bitimen1-System-Product-Name dbus-daemon[827]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.113' (uid=1000 pid=4653 comm="/usr/bin/nautilus --gapplication-service " label="unconfined")
+مئی 05 13:47:14 bitimen1-System-Product-Name systemd[1]: Starting Hostname Service...
+مئی 05 13:47:14 bitimen1-System-Product-Name dbus-daemon[827]: [system] Successfully activated service 'org.freedesktop.hostname1'
+مئی 05 13:47:14 bitimen1-System-Product-Name systemd[1]: Started Hostname Service.
+مئی 05 13:47:14 bitimen1-System-Product-Name nautilus[4653]: Called "net usershare info" but it failed: Failed to execute child process “net” (No such file or directory)
+مئی 05 13:47:23 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [Init] High DPI scaling is enabled.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [BaseApplication] Qv2ray 2.7.0 on Ubuntu 20.04.6 LTS x86_64
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [BaseApplication] Qv2ray Start Time:  49644012
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [BaseApplication] QV2RAY_BUILD_INFO Qv2ray built from Github Action
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [BaseApplication] QV2RAY_BUILD_EXTRA_INFO qt5.15.0-a35ce6fba825ae3e6b9e4f03c53e018db3efb848-ci.ubuntu-16.04
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [BaseApplication] QV2RAY_BUILD_NUMBER 7000
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [BaseApplication] This program comes with ABSOLUTELY NO WARRANTY.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: This is free software, and you are welcome to redistribute it
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: under certain conditions.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: Copyright (c) 2019-2021 Qv2ray Development Group.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: Third-party libraries that have been used in this program can be found in the About page.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [PlatformApplication] Startup Options: parser.isSet(noAPIOption): 0
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [PlatformApplication] Startup Options: parser.isSet(debugLogOption): 0
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [PlatformApplication] Startup Options: parser.isSet(noAutoConnectionOption): 0 [PlatformApplication] Startup Options: parser.isSet(noPluginsOption): 0 [PlatformApplication] Command line: errorMessage:
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [PlatformApplication] Non-fatal error, continue starting up.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [Translator] Found translations: en_US ja_JP yue zh_CN zh_TW [Translator] Found en_US in folder: /tmp/.mount_Qv2rayfjgK0E/usr/share/qv2ray/lang [Translator] Successfully installed a translator for en_US
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SettingsBackend] Application exec path: /tmp/.mount_Qv2rayfjgK0E/usr/bin
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SettingsBackend] Path: /tmp/.mount_Qv2rayfjgK0E/usr/bin/config/ does not contain a valid config file.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SettingsBackend] Found a config file, conf["config_version"].toString():  path: /home/bitimen1/.config/qv2ray/
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SettingsBackend] Path: /home/bitimen1/.config/qv2ray  is valid. [SettingsBackend] Using  /home/bitimen1/.config/qv2ray/  as the config path.
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [Translator] Found en_US in folder: /tmp/.mount_Qv2rayfjgK0E/usr/share/qv2ray/lang [Translator] Removed translations
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [Translator] Successfully installed a translator for en_US
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [PluginHost] Reloading plugin list
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [PluginHost] Loading plugin: libQvPlugin-BuiltinProtocolSupport.so from: /tmp/.mount_Qv2rayfjgK0E/usr/share/qv2ray/plugins [PluginHost] Loaded plugin: "Builtin Protocol Support" made by: "Qv2ray Core Workgroup"
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [PluginHost] Loading plugin: libQvPlugin-BuiltinSubscriptionSupport.so from: /tmp/.mount_Qv2rayfjgK0E/usr/share/qv2ray/plugins [PluginHost] Loaded plugin: "Builtin Subscription Support" made by: "Qv2ray Core Workgroup"
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [ConfigHandler] ConnectionHandler Constructor. [ConfigHandler] Loaded connection id: mllqfrbmaero into cache. [gRPCBackend] API Worker initialised. [gRPCBackend] API Worker started. [StyleManager] Found factory style: Windows
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [StyleManager] Found factory style: Fusion
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [StyleManager] Found QSS style at: ":/uistyles/flatwhite.css"
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [StyleManager] Found QSS style at: ":/uistyles/psblack.css"
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [StyleManager] Applying UI style: Fusion
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: QMetaObject::connectSlotsByName: No matching signal for on_setBypassCNBtn_clicked()
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: QMetaObject::connectSlotsByName: No matching signal for on_clearBypassCNBtn_clicked()
+مئی 05 13:47:24 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [Update] Start checking update for channel ID: 0
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [NetworkCore] Get without proxy. [Update] Received update info:
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]:  --> Latest: 2.7.0
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]:  --> Current: 2.7.0
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]:  --> Ignored: 0.0.0
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [Update] No suitable updates found on channel 0
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [RouteHandler] Processing a simple connection config
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [RouteHandler] Applying workaround when an outbound tag is empty
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [RouteHandler] Added global DNS config
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [InboundGenerator] Allocation is not used here, Not Implemented [InboundGenerator] Allocation is not used here, Not Implemented [RouteHandler] Added global inbound config [InboundGenerator] Allocation is not used here, Not Implemented [KernelHandler] Cannot disconnect when there's nothing connected.
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [KernelHandler] Outbound protocol vless is not a registered plugin outbound.
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [KernelHandler] Outbound protocol freedom is not a registered plugin outbound.
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [KernelHandler] Outbound protocol blackhole is not a registered plugin outbound.
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [KernelHandler] Applying new outbound settings.
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [KernelHandler] Starting kernels with V2RayIntegration.
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [V2RayInteraction] V2Ray output: Xray 1.8.11 (Xray, Penetrates Everything.) 45ab4cb (go1.22.2 linux/amd64);A unified platform for anti-censorship.
+مئی 05 13:47:25 bitimen1-System-Product-Name gnome-shell[4390]: [4383:4411:0505/134725.735842:ERROR:registration_request.cc(274)] Registration URL fetching failed.
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [V2RayInteraction] V2Ray version: Xray 1.8.11 (Xray, Penetrates Everything.) 45ab4cb (go1.22.2 linux/amd64) [V2RayInteraction] Starting V2Ray core with test options [V2RayInteraction] Config file check passed. [V2RayInteraction] V2Ray kernel process status changed: Starting [V2RayInteraction] V2Ray kernel process status changed: Running [V2RayInteraction] Starting API [ConnectionItemWidget] ConnectionItemWidgetOnConnected signal received for: mllqfrbmaero [MainWindowExtra] ProxyAddress: 127.0.0.1
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [MainWindowExtra] HTTP Port: 8889
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [MainWindowExtra] SOCKS Port: 1089
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SystemProxy] Setting up System Proxy
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SystemProxy] Qv2ray will set system proxy to use HTTP
+مئی 05 13:47:25 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SystemProxy] Qv2ray will set system proxy to use SOCKS
+مئی 05 13:47:25 bitimen1-System-Product-Name dbus-daemon[827]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+مئی 05 13:47:26 bitimen1-System-Product-Name org.gnome.Nautilus[4688]: [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy;mode;manual [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.http;host;127.0.0.1 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.http;port;8889 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.ftp;host;127.0.0.1 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.ftp;port;8889 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.https;host;127.0.0.1 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.https;port;8889 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.socks;host;127.0.0.1 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy.socks;port;1089 [SystemProxy] [0] Program: gsettings, Args: set;org.gnome.system.proxy;mode;manual [gRPCBackend] gRPC Version: 1.19.1
+مئی 05 13:47:44 bitimen1-System-Product-Name systemd[1]: systemd-hostnamed.service: Succeeded.
+مئی 05 13:48:11 bitimen1-System-Product-Name gnome-shell[2382]: ../clutter/clutter/clutter-actor.c:10558: The clutter_actor_set_allocation() function can only be called from within the implementation of the ClutterActor::allocate() virtual function.
+مئی 05 13:48:13 bitimen1-System-Product-Name systemd[2159]: Started Application launched by gnome-shell.
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): EDID vendor "ACI", prod id 9370
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Using hsync ranges from config file
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Using vrefresh ranges from config file
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Printing DDC gathered Modelines:
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz eP)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   31.50  640 656 720 840  480 481 484 500 -hsync -vsync (37.5 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   30.24  640 704 768 864  480 483 486 525 -hsync -vsync (35.0 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "720x400"x0.0   28.32  720 738 846 900  400 412 414 449 -hsync +vsync (31.5 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x0.0  135.00  1280 1296 1440 1688  1024 1025 1028 1066 +hsync +vsync (80.0 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   78.75  1024 1040 1136 1312  768 769 772 800 +hsync +vsync (60.0 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   75.00  1024 1048 1184 1328  768 771 777 806 -hsync -vsync (56.5 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "832x624"x0.0   57.28  832 864 928 1152  624 625 628 667 -hsync -vsync (49.7 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   49.50  800 816 896 1056  600 601 604 625 +hsync +vsync (46.9 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "800x600"x0.0   50.00  800 856 976 1040  600 637 643 666 +hsync +vsync (48.1 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1152x864"x0.0  108.00  1152 1216 1344 1600  864 865 868 900 +hsync +vsync (67.5 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x960"x0.0  108.00  1280 1376 1488 1800  960 961 964 1000 +hsync +vsync (60.0 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1440x900"x0.0  106.50  1440 1520 1672 1904  900 903 909 934 -hsync +vsync (55.9 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1680x1050"x0.0  146.25  1680 1784 1960 2240  1050 1053 1059 1089 -hsync +vsync (65.3 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x720"x60.0   74.48  1280 1336 1472 1664  720 721 724 746 -hsync +vsync (44.8 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name /usr/lib/gdm3/gdm-x-session[2252]: (II) modeset(0): Modeline "1280x800"x0.0   83.50  1280 1352 1480 1680  800 803 809 831 -hsync +vsync (49.7 kHz e)
+مئی 05 13:48:14 bitimen1-System-Product-Name gnome-network-panel.desktop[4872]: ../src/intel/isl/isl.c:2105: FINISHME: ../src/intel/isl/isl.c:isl_surf_supports_ccs: CCS for 3D textures is disabled, but a workaround is available.
+مئی 05 13:48:15 bitimen1-System-Product-Name dbus-daemon[827]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.117' (uid=1000 pid=4872 comm="gnome-control-center network " label="unconfined")
+مئی 05 13:48:15 bitimen1-System-Product-Name systemd[1]: Starting Hostname Service...
+مئی 05 13:48:15 bitimen1-System-Product-Name dbus-daemon[827]: [system] Successfully activated service 'org.freedesktop.hostname1'
+مئی 05 13:48:15 bitimen1-System-Product-Name systemd[1]: Started Hostname Service.
+مئی 05 13:48:38 bitimen1-System-Product-Name gnome-shell[2382]: Some code accessed the property 'discreteGpuAvailable' on the module 'appDisplay'. That property was defined with 'let' or 'const' inside the module. This was previously supported, but is not correct according to the ES6 standard. Any symbols to be exported from a module must be defined with 'var'. The property access will work as previously for the time being, but please fix your code anyway.
+مئی 05 13:48:39 bitimen1-System-Product-Name systemd[2159]: Started Application launched by gnome-shell.
+مئی 05 13:48:39 bitimen1-System-Product-Name systemd[2159]: Started VTE child process 4936 launched by gnome-terminal-server process 3582.
+مئی 05 13:48:39 bitimen1-System-Product-Name systemd[2159]: gnome-launched-org.gnome.Terminal.desktop-4928.scope: Succeeded.
+مئی 05 13:48:45 bitimen1-System-Product-Name systemd[1]: systemd-hostnamed.service: Succeeded.
+مئی 05 13:49:01 bitimen1-System-Product-Name sshd[5161]: Accepted password for bitimen1 from 192.168.10.113 port 62262 ssh2
+مئی 05 13:49:01 bitimen1-System-Product-Name sshd[5161]: pam_unix(sshd:session): session opened for user bitimen1 by (uid=0)
+مئی 05 13:49:01 bitimen1-System-Product-Name systemd-logind[859]: New session 4 of user bitimen1.
+مئی 05 13:49:01 bitimen1-System-Product-Name systemd[1]: Started Session 4 of user bitimen1.
+مئی 05 13:49:04 bitimen1-System-Product-Name systemd[2159]: Starting Notification regarding a new release of Ubuntu...
+مئی 05 13:49:07 bitimen1-System-Product-Name check-new-release-gtk[5474]: Checking for a new Ubuntu release
+مئی 05 13:49:07 bitimen1-System-Product-Name check-new-release-gtk[5474]: Please install all available updates for your release before upgrading.
+مئی 05 13:49:07 bitimen1-System-Product-Name systemd[2159]: update-notifier-release.service: Main process exited, code=exited, status=1/FAILURE
+مئی 05 13:49:07 bitimen1-System-Product-Name systemd[2159]: update-notifier-release.service: Failed with result 'exit-code'.
+مئی 05 13:49:07 bitimen1-System-Product-Name systemd[2159]: Failed to start Notification regarding a new release of Ubuntu.
